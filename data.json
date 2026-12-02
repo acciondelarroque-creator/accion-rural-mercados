@@ -3,9 +3,9 @@
   "url": "https://www.bcr.com.ar/es/mercados/mercado-de-granos/cotizaciones/cotizaciones-locales-0",
   "date": "01/12/2026",
   "values": {
-    "soja": 580000,
+    "soja": 580000.0,
     "maiz": null,
-    "trigo": 299100,
+    "trigo": 299100.0,
     "girasol": null,
     "sorgo": null
   },
@@ -36,7 +36,7 @@
       "trigo": "Dic-26"
     }
   },
-  "updated": "2026-12-02T14:15:00+00:00",
+  "updated": "2026-12-02T14:22:12.851885+00:00",
   "estimativos": {
     "trigo": null,
     "maiz": 276600,
