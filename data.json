@@ -19,16 +19,16 @@
   "chicago": {
     "source": "BCR - Chicago/Kansas (CME Group)",
     "url": "https://www.bcr.com.ar/es/mercados/mercado-de-granos/cotizaciones/cotizaciones-internacionales-1",
-    "date": "02/12/2026",
+    "date": "03/12/2026",
     "values": {
-      "soja": 467.85,
-      "maiz": 176.76,
-      "trigo": 225.06
+      "soja": 463.71,
+      "maiz": 177.16,
+      "trigo": 226.07
     },
     "changes": {
-      "soja": 1.1,
-      "maiz": 1.18,
-      "trigo": 1.29
+      "soja": -4.78,
+      "maiz": 0.39,
+      "trigo": 1.01
     },
     "contracts": {
       "soja": "Ene-27",
@@ -36,7 +36,7 @@
       "trigo": "Dic-26"
     }
   },
-  "updated": "2026-12-03T16:25:27.777340+00:00",
+  "updated": "2026-12-04T09:08:02.883940+00:00",
   "estimativos": {
     "trigo": null,
     "maiz": 276600,
