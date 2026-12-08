@@ -3,14 +3,14 @@
   "url": "https://www.bcr.com.ar/es/mercados/mercado-de-granos/cotizaciones/cotizaciones-locales-0",
   "date": "03/12/2026",
   "values": {
-    "soja": 575000.0,
-    "maiz": 288000.0,
-    "trigo": 318600.0,
+    "soja": 575000,
+    "maiz": 288000,
+    "trigo": 318600,
     "girasol": null,
     "sorgo": null
   },
   "changes": {
-    "soja": 0.0,
+    "soja": 0,
     "maiz": 1.89,
     "trigo": 1.73,
     "girasol": null,
@@ -42,7 +42,7 @@
     "maiz": null,
     "sorgo": 297670,
     "soja": null,
-    "girasol": 724000,
+    "girasol": 716000,
     "date": "03/12/2026"
   },
   "localDetails": {
@@ -52,9 +52,9 @@
       "maiz": 178.99,
       "sorgo": 185,
       "soja": 357.36,
-      "girasol": 449.97
+      "girasol": 445
     },
-    "source": "GRANAR · pizarra compartida",
+    "source": "BCR - Cámara Arbitral de Cereales",
     "published": "04/12/2026",
     "date": "03/12/2026"
   },
