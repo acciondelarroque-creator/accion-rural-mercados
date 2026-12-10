@@ -1,19 +1,19 @@
 {
   "source": "Bolsa de Comercio de Rosario - Cámara Arbitral de Cereales",
   "url": "https://www.bcr.com.ar/es/mercados/mercado-de-granos/cotizaciones/cotizaciones-locales-0",
-  "date": "04/12/2026",
+  "date": "09/12/2026",
   "values": {
-    "soja": 575000.0,
-    "maiz": 290000.0,
-    "trigo": 322400.0,
-    "girasol": 693160.0,
-    "sorgo": null
+    "soja": 575000,
+    "maiz": 290880,
+    "trigo": 326430,
+    "girasol": 646400,
+    "sorgo": 298960
   },
   "changes": {
-    "soja": 0.0,
-    "maiz": 0.69,
-    "trigo": 1.19,
-    "girasol": null,
+    "soja": 0,
+    "maiz": 0.3,
+    "trigo": 1.25,
+    "girasol": -6.75,
     "sorgo": null
   },
   "chicago": {
@@ -23,12 +23,12 @@
     "values": {
       "soja": 466.47,
       "maiz": 172.93,
-      "trigo": 219.73
+      "trigo": 198.24
     },
     "changes": {
       "soja": 2.39,
       "maiz": 1.08,
-      "trigo": -4.68
+      "trigo": -5.05
     },
     "contracts": {
       "soja": "Ene-27",
@@ -36,34 +36,34 @@
       "trigo": "Dic-26"
     }
   },
-  "updated": "2026-12-10T04:59:24.434806+00:00",
+  "updated": "2026-12-10T13:13:00-03:00",
   "estimativos": {
     "trigo": null,
     "maiz": null,
-    "sorgo": 298220,
+    "sorgo": null,
     "soja": null,
     "girasol": null,
-    "date": "04/12/2026"
+    "date": "09/12/2026"
   },
   "localDetails": {
-    "tc_bna": 1612,
+    "tc_bna": 1616,
     "usd": {
-      "trigo": 200,
-      "maiz": 179.9,
+      "trigo": 202,
+      "maiz": 180,
       "sorgo": 185,
-      "soja": 356.7,
-      "girasol": 430
+      "soja": 355.82,
+      "girasol": 400
     },
     "source": "BCR - Cámara Arbitral de Cereales",
-    "published": "04/12/2026",
-    "date": "04/12/2026"
+    "published": "09/12/2026",
+    "date": "09/12/2026"
   },
-  "display_date": "04/12/2026",
+  "display_date": "09/12/2026",
   "daily_differences": {
     "soja": 0,
-    "maiz": 0,
-    "trigo": 0,
-    "girasol": 0,
-    "sorgo": 0
+    "maiz": 0.3,
+    "trigo": 1.25,
+    "girasol": -6.75,
+    "sorgo": null
   }
 }
