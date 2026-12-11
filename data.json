@@ -1,16 +1,16 @@
 {
   "source": "Bolsa de Comercio de Rosario - Cámara Arbitral de Cereales",
   "url": "https://www.bcr.com.ar/es/mercados/mercado-de-granos/cotizaciones/cotizaciones-locales-0",
-  "date": "09/12/2026",
+  "date": "10/12/2026",
   "values": {
-    "soja": 575000.0,
-    "maiz": 290880.0,
-    "trigo": 326430.0,
-    "girasol": 646400.0,
-    "sorgo": 298960.0
+    "soja": 570000,
+    "maiz": 292000,
+    "trigo": 331900,
+    "girasol": 647600,
+    "sorgo": 299515
   },
   "changes": {
-    "soja": 0.0,
+    "soja": 0,
     "maiz": 0.3,
     "trigo": 1.25,
     "girasol": -6.75,
@@ -36,29 +36,29 @@
       "trigo": "Dic-26"
     }
   },
-  "updated": "2026-12-11T07:03:09.362186+00:00",
+  "updated": "2026-12-11T19:19:49.607Z",
   "estimativos": {
     "trigo": null,
     "maiz": null,
     "sorgo": null,
     "soja": null,
     "girasol": null,
-    "date": "09/12/2026"
+    "date": "10/12/2026"
   },
   "localDetails": {
-    "tc_bna": 1616,
+    "tc_bna": 1619,
     "usd": {
-      "trigo": 202,
-      "maiz": 180,
+      "trigo": 205,
+      "maiz": 180.36,
       "sorgo": 185,
-      "soja": 355.82,
+      "soja": 352.07,
       "girasol": 400
     },
     "source": "BCR - Cámara Arbitral de Cereales",
-    "published": "09/12/2026",
-    "date": "09/12/2026"
+    "published": "10/12/2026",
+    "date": "10/12/2026"
   },
-  "display_date": "09/12/2026",
+  "display_date": "10/12/2026",
   "daily_differences": {
     "soja": 0,
     "maiz": 0.3,
