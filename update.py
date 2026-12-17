@@ -191,9 +191,17 @@ def main():
     local_response.raise_for_status()
     fecha_local, valores = obtener_precios(BeautifulSoup(local_response.text, "html.parser"))
 
-    chicago_response = obtener_con_reintentos(CHICAGO_URL, headers)
-    chicago_response.raise_for_status()
-    fecha_chicago, chicago = obtener_chicago(BeautifulSoup(chicago_response.text, "html.parser"))
+    # Chicago se procesa de forma independiente: un fallo en la tabla internacional
+    # no debe impedir guardar una pizarra local nueva y verificada.
+    chicago_error = None
+    try:
+        chicago_response = obtener_con_reintentos(CHICAGO_URL, headers)
+        chicago_response.raise_for_status()
+        fecha_chicago, chicago = obtener_chicago(BeautifulSoup(chicago_response.text, "html.parser"))
+    except Exception as exc:
+        chicago_error = str(exc)
+        fecha_chicago, chicago = None, None
+        print(f"Advertencia: no se actualiza Chicago en esta ejecución: {chicago_error}")
 
     ahora_ar = datetime.now(ZoneInfo("America/Argentina/Buenos_Aires"))
 
@@ -244,14 +252,15 @@ def main():
             "changes": cambios_locales
         })
 
-    datos["chicago"] = {
-        "source": "BCR - Chicago/Kansas (CME Group)",
-        "url": CHICAGO_URL,
-        "date": fecha_chicago,
-        "values": {k: v["value"] for k, v in chicago.items()},
-        "changes": {k: v["change"] for k, v in chicago.items()},
-        "contracts": {k: v["contract"] for k, v in chicago.items()}
-    }
+    if chicago is not None:
+        datos["chicago"] = {
+            "source": "BCR - Chicago/Kansas (CME Group)",
+            "url": CHICAGO_URL,
+            "date": fecha_chicago,
+            "values": {k: v["value"] for k, v in chicago.items()},
+            "changes": {k: v["change"] for k, v in chicago.items()},
+            "contracts": {k: v["contract"] for k, v in chicago.items()}
+        }
 
 
     anterior_salida = cargar_json(OUTPUT_FILE)
