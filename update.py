@@ -134,8 +134,8 @@ def obtener_chicago(soup):
     # Posiciones de referencia acordadas para la marquesina.
     referencias_fijas = {
         "soja": "Ene-27",
-        "maiz": "Dic-26",
-        "trigo": "Dic-26",
+        "maiz": "Mar-27",
+        "trigo": "Mar-27",
     }
 
     filas = {}
