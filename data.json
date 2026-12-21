@@ -1,18 +1,18 @@
 {
   "source": "Bolsa de Comercio de Rosario - Cámara Arbitral de Cereales",
   "url": "https://www.bcr.com.ar/es/mercados/mercado-de-granos/cotizaciones/cotizaciones-locales-0",
-  "date": "17/12/2026",
+  "date": "18/12/2026",
   "values": {
-    "soja": 560000,
-    "maiz": 289800,
-    "trigo": 322000,
+    "soja": 570000.0,
+    "maiz": 290700.0,
+    "trigo": 323000.0,
     "girasol": null,
     "sorgo": null
   },
   "changes": {
-    "soja": 0.9,
-    "maiz": -0.07,
-    "trigo": -2.42,
+    "soja": 1.79,
+    "maiz": 0.31,
+    "trigo": 0.31,
     "girasol": null,
     "sorgo": null
   },
@@ -36,7 +36,7 @@
       "trigo": "Mar-27"
     }
   },
-  "updated": "2026-12-21T14:05:00Z",
+  "updated": "2026-12-21T14:05:49.050834+00:00",
   "estimativos": {
     "trigo": null,
     "maiz": null,
