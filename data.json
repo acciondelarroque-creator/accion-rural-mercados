@@ -22,7 +22,7 @@
     "date": "22/12/2026",
     "values": {
       "soja": 465.74,
-      "maiz": 174.30,
+      "maiz": 174.3,
       "trigo": 218.08
     },
     "changes": {
@@ -36,7 +36,7 @@
       "trigo": "Mar-27"
     }
   },
-  "updated": "2026-12-23T20:03:35+00:00",
+  "updated": "2026-12-23T20:04:18.889318+00:00",
   "estimativos": {
     "trigo": null,
     "maiz": null,
