@@ -3,18 +3,18 @@
   "url": "https://www.bcr.com.ar/es/mercados/mercado-de-granos/cotizaciones/cotizaciones-locales-0",
   "date": "23/12/2026",
   "values": {
-    "soja": 585000,
+    "soja": 585000.0,
     "maiz": null,
-    "trigo": 332100,
+    "trigo": 332100.0,
     "girasol": null,
     "sorgo": null
   },
   "changes": {
     "soja": 1.39,
-    "maiz": 0.07,
+    "maiz": null,
     "trigo": 0.06,
-    "girasol": 1.25,
-    "sorgo": 0.07
+    "girasol": null,
+    "sorgo": null
   },
   "chicago": {
     "source": "BCR - Chicago/Kansas (CME Group)",
@@ -36,7 +36,7 @@
       "trigo": "Mar-27"
     }
   },
-  "updated": "2026-12-28T14:05:00+00:00",
+  "updated": "2026-12-28T14:05:59.057576+00:00",
   "estimativos": {
     "trigo": null,
     "maiz": 291600,
