@@ -1,34 +1,34 @@
 {
   "source": "Bolsa de Comercio de Rosario - Cámara Arbitral de Cereales",
   "url": "https://www.bcr.com.ar/es/mercados/mercado-de-granos/cotizaciones/cotizaciones-locales-0",
-  "date": "23/12/2026",
+  "date": "28/12/2026",
   "values": {
-    "soja": 585000.0,
-    "maiz": null,
-    "trigo": 332100.0,
+    "soja": 580000,
+    "maiz": 287000,
+    "trigo": 332400,
     "girasol": null,
     "sorgo": null
   },
   "changes": {
-    "soja": 1.39,
+    "soja": -0.85,
     "maiz": null,
-    "trigo": 0.06,
+    "trigo": 0.09,
     "girasol": null,
     "sorgo": null
   },
   "chicago": {
     "source": "BCR - Chicago/Kansas (CME Group)",
     "url": "https://www.bcr.com.ar/es/mercados/mercado-de-granos/cotizaciones/cotizaciones-internacionales-1",
-    "date": "23/12/2026",
+    "date": "28/12/2026",
     "values": {
-      "soja": 472.07,
-      "maiz": 175.98,
-      "trigo": 219.46
+      "soja": 461.79,
+      "maiz": 172.24,
+      "trigo": 212.75
     },
     "changes": {
-      "soja": 6.34,
-      "maiz": 1.77,
-      "trigo": 1.65
+      "soja": -7.72,
+      "maiz": -3.05,
+      "trigo": -4.23
     },
     "contracts": {
       "soja": "Ene-27",
@@ -36,29 +36,29 @@
       "trigo": "Mar-27"
     }
   },
-  "updated": "2026-12-28T23:43:07.180155+00:00",
+  "updated": "2026-12-29T20:05:00Z",
   "estimativos": {
     "trigo": null,
-    "maiz": 291600,
-    "sorgo": 291600,
+    "maiz": 287000,
+    "sorgo": 291780,
     "soja": null,
-    "girasol": 607500,
-    "date": "23/12/2026"
+    "girasol": 607900,
+    "date": "28/12/2026"
   },
   "localDetails": {
-    "tc_bna": 1620,
+    "tc_bna": 1621,
     "usd": {
-      "trigo": 205,
-      "maiz": 180,
+      "trigo": 205.06,
+      "maiz": 177.05,
       "sorgo": 180,
-      "soja": 361.11,
-      "girasol": 375
+      "girasol": 375.02,
+      "soja": 357.8
     },
     "source": "BCR - Cámara Arbitral de Cereales",
-    "published": "28/12/2026",
-    "date": "23/12/2026"
+    "published": "29/12/2026",
+    "date": "28/12/2026"
   },
-  "display_date": "23/12/2026",
+  "display_date": "28/12/2026",
   "daily_differences": {
     "soja": 0,
     "maiz": 0.3,
