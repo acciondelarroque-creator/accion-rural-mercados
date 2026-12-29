@@ -175,6 +175,17 @@ def obtener_chicago(soup):
                 }
                 precio, variacion = pares[producto]
 
+        elif etiqueta == "Mar-27":
+            # En Mar-27, BCR presenta: Trigo Chicago/1, Trigo Chicago/2,
+            # Maíz Chicago/3, Soja Chicago/4 y sus variaciones.
+            # La marquesina usa Trigo Chicago/2 y Maíz Chicago/3.
+            if len(numeros) >= 6:
+                pares = {
+                    "trigo": (numeros[2], numeros[3]),
+                    "maiz": (numeros[4], numeros[5]),
+                }
+                precio, variacion = pares[producto]
+
         referencias[producto] = {"contract": etiqueta, "value": precio, "change": variacion}
 
     faltantes = [k for k, v in referencias.items() if v["value"] is None]
