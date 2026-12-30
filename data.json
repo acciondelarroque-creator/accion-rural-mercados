@@ -13,8 +13,8 @@
     "soja": 1.38,
     "maiz": 1.05,
     "trigo": 0.78,
-    "girasol": 3.93,
-    "sorgo": 2.71
+    "girasol": null,
+    "sorgo": null
   },
   "chicago": {
     "source": "BCR - Chicago/Kansas (CME Group)",
@@ -36,7 +36,7 @@
       "trigo": "Mar-27"
     }
   },
-  "updated": "2026-12-30T16:59:00-03:00",
+  "updated": "2026-12-30T20:00:46.071898+00:00",
   "estimativos": {
     "trigo": null,
     "maiz": null,
