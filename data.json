@@ -3,10 +3,10 @@
   "url": "https://www.bcr.com.ar/es/mercados/mercado-de-granos/cotizaciones/cotizaciones-locales-0",
   "date": "30/12/2026",
   "values": {
-    "soja": 587000.0,
-    "maiz": 289350.0,
-    "trigo": 335550.0,
-    "girasol": 632190.0,
+    "soja": 587000,
+    "maiz": 289350,
+    "trigo": 335550,
+    "girasol": 632190,
     "sorgo": null
   },
   "changes": {
@@ -40,25 +40,25 @@
   "estimativos": {
     "trigo": null,
     "maiz": null,
-    "sorgo": null,
+    "sorgo": 299880,
     "soja": null,
     "girasol": null,
-    "date": "29/12/2026"
+    "date": "30/12/2026"
   },
   "localDetails": {
-    "tc_bna": 1620,
+    "tc_bna": 1621,
     "usd": {
-      "trigo": 206.79,
-      "maiz": 179.01,
-      "sorgo": 185.0,
-      "girasol": 390.0,
-      "soja": 362.96
+      "trigo": 207,
+      "maiz": 178.5,
+      "sorgo": 185,
+      "girasol": 390,
+      "soja": 362.12
     },
     "source": "BCR - Cámara Arbitral de Cereales",
     "published": "30/12/2026",
-    "date": "29/12/2026"
+    "date": "30/12/2026"
   },
-  "display_date": "29/12/2026",
+  "display_date": "30/12/2026",
   "daily_differences": {
     "soja": 0,
     "maiz": 0.3,
